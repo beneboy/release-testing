@@ -1,0 +1,14 @@
+[project]
+name = "release-testing"
+version = "0.1.0"
+description = "Minimal package to test publishing to PyPI."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/release_testing"]
